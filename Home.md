@@ -1,3 +1,3 @@
 Welcome to the Proyecto-ISPC-Inmobiliaria wiki!
 
-[Documento IEEE 830](https://drive.google.com/drive/u/2/folders/1N3YKMbS_MxZyBTijVhv9Z0BLLh9-tC_0)
+[Documento IEEE 830](https://docs.google.com/document/d/1ZmlhpX9Q6vGNmeRVey4kUeZT_S0P91Tr/edit)
